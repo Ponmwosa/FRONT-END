@@ -1,0 +1,76 @@
+.box-1{
+    border:  solid 5px;
+    padding: 20px;
+    margin: 10px;
+
+}
+
+.box-2{
+    border: dashed 3px;
+    color: red;
+    border-width: 20px;
+    padding: 20px;
+    margin: 10px;
+}
+
+.box-3{
+    border: double 8px;
+    color: green;
+    background-color: #f0f0f0;
+    margin: 10px;
+
+}
+
+
+.traffic-light-top{
+    height: 100px;
+    weight:1x;
+    border: 5px solid black;
+    border-bottom: none;
+
+    
+}
+
+.traffic-light-bottom{
+    border-width:100px;
+    border: 5px solid black;
+    border-top: none;
+}
+
+.sign-board{
+    border: 2px dotted orange;
+    border-width: 30px;
+    text-align: center;
+    border-top: none;
+    padding: 10px;
+}
+
+.round-1{
+    height: 100px;
+    width: 100px;
+    border: 2px solid black;
+    border-radius: 50%;
+    text-align: center;
+    margin: 10px;
+}
+
+.round-2{
+    width: 300px;
+    height: 50px;
+    border: solid;
+    border-radius: 25px;
+    text-align: center;
+    margin: 10px;
+
+}
+
+
+.round-3{
+    width: 150px;
+    height: 0;
+    border-bottom: solid blue 50px;
+    border-left: solid transparent 25px;
+    border-right: solid transparent 25px;
+    border-top: none;
+
+}

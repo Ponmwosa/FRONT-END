@@ -1,0 +1,192 @@
+
+.de{
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size: 40px;
+}
+
+.plash img{
+    width: 1400px;
+    margin-top: 120px;
+}
+
+.lorem{
+    font-size: 20px;
+    font-family: inter, sans-serif;
+    margin-top: 90px;
+}
+
+.project a{
+    color: black;
+    font-size: 25px;
+    font-weight: bolder;
+}
+
+.project{
+    margin-bottom: 90px;
+    font-size: 1 ;
+
+}
+
+#section1{
+    padding-left: 40px;
+
+}
+
+#section2 {
+    background-color: black;
+    color: white;
+    padding-left: 40px;
+    height: 400px;
+    margin-top: 0;
+}
+
+.founders{
+font-size: 60px;
+font-weight: 500;
+padding-top: 1px;
+    
+}
+
+.ourwork a{
+    color: white;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+#section3{
+    margin-top: 70px;
+    padding-left: 40px;
+    
+}
+
+.recent{
+    padding-left: 45px;
+    color: grey;
+    font-size: 50px;
+    font-weight: lighter;
+}
+
+.recent h5{
+    font-weight: lighter;
+}
+
+.sign{
+    display: flex;
+    justify-content: space-around;
+}
+
+.sign-1 img{
+    width: 650px;
+    display: flex;
+}
+
+.sign2 img{
+    width:650px;
+    display: flex;
+}
+
+.flag img{
+    width: 650px;
+    display: flex;
+}   
+
+.boxes img{
+    width: 650px;
+    display: flex;
+}
+
+.sign3{
+    display: flex;
+    justify-content: space-around;
+    margin-top: 70px;
+}
+
+#section3 p{
+    font-size: 30px;
+}
+
+.allwork a{
+    color: black;
+    font-weight: bolder;
+    padding-left: 40px;
+}
+
+.allwork{
+    margin-top: 30px;
+    margin-bottom: 80px;
+    
+}
+.some{
+    font-size: 30px;
+    margin-bottom: 90px;
+    text-align: center;
+    padding-top: 70px;
+    font-weight: bolder;
+
+
+}
+
+#logo1 {
+    background-color: black;
+    height: 800px;
+    padding-left: px;
+
+}
+
+.some{
+    color: white;
+}
+
+.img1{
+    display: flex;
+    justify-content: space-evenly;
+    margin-bottom: 150px;
+}
+
+.img2{
+    display: flex;
+    justify-content: space-evenly;
+    margin-bottom: 150px;
+}
+
+.img3{
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.interest{
+    font-size: 70px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    padding-left: 0px;
+
+}
+
+.sheldule a{
+    color: black;
+    font-weight: bolder;
+    font-size: 20px;   
+}
+
+#interested{
+    padding-left: 40px;
+    margin-top: 100px;
+    margin-bottom: 200px;
+}
+
+.found{
+    font-weight: lighter;
+    font-size: 30px;
+    padding-left: ;
+}
+
+#foundation{
+    padding-left: 40px;
+}
+
+
+
+
+
+
+
+

@@ -1,0 +1,40 @@
+#main-title{
+    color: darkblue;
+}
+
+.user{
+    font-weight: bold;
+}
+
+.Email{
+    color: purple;
+}
+
+P{
+    color: gray;
+}
+
+.active{
+    background-color: yellow;
+    display: inline;
+}
+
+a{
+    text-decoration: none;
+}
+
+.file{
+    color: green;
+}
+
+.image{
+    color: orange;
+}
+
+.note{
+    font-family: cursive;    
+}
+
+.danger{
+    background-color: red;
+}
